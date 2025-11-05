@@ -1,0 +1,17 @@
+{
+    "key1": 3,
+    "key2": "a string",
+    "key3": {
+        "innerkey1": 100
+    },
+    "key4": [
+        1,
+        2,
+        "aoiwefjweoijf",
+        [
+            {
+                "listkeythingy": 234
+            }
+        ]
+    ]
+}
